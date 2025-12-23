@@ -1,0 +1,22 @@
+# Unity
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+
+# Visual Studio
+.vs/
+*.csproj.user
+*.suo
+
+# .NET
+bin/
+obj/
+
+# OS
+.DS_Store
+Thumbs.db
+
